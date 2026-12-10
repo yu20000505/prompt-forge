@@ -13,6 +13,7 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-6f7f66)](#quick-start)
 [![Node](https://img.shields.io/badge/node-%E2%89%A520-6f7f66)](#build)
 [![Deps](https://img.shields.io/badge/runtime%20deps-0-6f7f66)](#build)
+[![Try Prompt Forge · NovelAI 提示词工坊 on Socialistic](https://socialistic.ai/api/embed/prompt-forge-cccd87?lang=zh)](https://socialistic.ai/zh/skill/prompt-forge-cccd87?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge)
 
 写一句中文，得到 NovelAI 能直接用的 **正向标签流 + UC 负向**；
 也能产出「英文 + 中文对照」的角色设定，以及可自由拼装的细分 tag。
@@ -108,6 +109,7 @@ Prompt Forge 负责这层翻译，然后让你**用一句人话继续微调**（
 
 | 方式 | 适合 | 怎么做 |
 | --- | --- | --- |
+| 🌐 **在线试跑** | 先看效果 / 不装本地环境 | 直接[在线生成 NovelAI 标签流与角色锚点](https://socialistic.ai/zh/skill/prompt-forge-cccd87?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)（免装 Node 与本地配置接口 Key） |
 | 🖥️ **桌面版 exe** | 只想用 | 下载 `PromptForge-Desktop.exe`，双击。原生窗口，不开浏览器、没有命令行 |
 | ⌨️ **命令行 exe** | 少一个窗口 | 下载 `PromptForge.exe`，双击后自动用浏览器打开 <http://127.0.0.1:43125> |
 | 🧑‍💻 **源码** | 想改 | `git clone` → `node src/server.mjs`（Windows 也可双击 `启动.bat`），需要 Node 20+ |
