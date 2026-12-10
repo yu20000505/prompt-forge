@@ -13,6 +13,7 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-6f7f66)](#quick-start)
 [![Node](https://img.shields.io/badge/node-%E2%89%A520-6f7f66)](#build)
 [![Deps](https://img.shields.io/badge/runtime%20deps-0-6f7f66)](#build)
+[![Try Prompt Forge · NovelAI 提示词工坊 on Socialistic](https://socialistic.ai/api/embed/prompt-forge-cccd87?lang=en)](https://socialistic.ai/en/skill/prompt-forge-cccd87?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge)
 
 Write one sentence in Chinese and get **positive danbooru tags + a UC negative** ready for NovelAI.
 Also produces character sheets (English tags + Chinese reading) and composable segment tags.
@@ -107,6 +108,7 @@ Prompt Forge does that translation, then lets you keep adjusting **in plain lang
 
 | Way | Best for | How |
 | --- | --- | --- |
+| 🌐 **Try online** | Previewing without local setup | [Generate NovelAI tags and character anchors online](https://socialistic.ai/en/skill/prompt-forge-cccd87?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) (no Node install or API key wiring needed) |
 | 🖥️ **Desktop exe** | Just using it | Download `PromptForge-Desktop.exe`, double-click. Native window, no browser, no console |
 | ⌨️ **Console exe** | One less window | Download `PromptForge.exe`; it starts a local server and opens <http://127.0.0.1:43125> |
 | 🧑‍💻 **From source** | Tinkering | `git clone` → `node src/server.mjs` (or `启动.bat` on Windows). Needs Node 20+ |
